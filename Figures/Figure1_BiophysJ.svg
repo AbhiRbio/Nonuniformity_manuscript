@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.87561512"
-     inkscape:cx="324.91444"
-     inkscape:cy="388.29846"
+     inkscape:zoom="0.91392212"
+     inkscape:cx="316.7666"
+     inkscape:cy="385.15317"
      inkscape:window-width="1920"
      inkscape:window-height="945"
      inkscape:window-x="0"
@@ -11199,7 +11199,7 @@
          inkscape:label="C_1"><tspan
            x="493.9712"
            y="28.608078"
-           id="tspan1">Simulation snapshot</tspan></text></g><g
+           id="tspan16">Simulation snapshot</tspan></text></g><g
        id="g4576"
        inkscape:label="Figure 1B"
        transform="matrix(0.90669943,0,0,0.90669943,14.773611,2.0440554)"><g
@@ -11300,8 +11300,8 @@
            r="1.0765166" /><circle
            style="fill:#8065a4;fill-opacity:1;stroke:#000000;stroke-width:0.225959;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0"
            id="hip1r_new_14"
-           cx="41.268562"
-           cy="35.267723"
+           cx="41.625229"
+           cy="35.125057"
            r="1.0765166" /><circle
            style="fill:#8065a4;fill-opacity:1;stroke:#000000;stroke-width:0.225959;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0"
            id="circle24"
@@ -11464,7 +11464,7 @@
          inkscape:label="B_10"><tspan
            x="258.86346"
            y="32.235031"
-           id="tspan2">Agent-based model</tspan></text><text
+           id="tspan17">Agent-based model</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.29180931,0,0,0.29180931,47.027022,1.9403962)"
          id="text4-3"
@@ -11472,7 +11472,7 @@
          inkscape:label="B_9"><tspan
            x="125.45703"
            y="163.22917"
-           id="tspan3">Model points</tspan></text><text
+           id="tspan18">Model points</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.29180931,0,0,0.29180931,9.0029571,-3.5189468)"
          id="text4-3-5"
@@ -11480,7 +11480,7 @@
          inkscape:label="B_8"><tspan
            x="125.45703"
            y="163.22917"
-           id="tspan4">Actin</tspan></text><text
+           id="tspan19">Actin</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,41.876446,-4.1932273)"
          id="text16"
@@ -11488,7 +11488,7 @@
          inkscape:label="B_7"><tspan
            x="1"
            y="86.096746"
-           id="tspan5">Growing end</tspan></text><text
+           id="tspan20">Growing end</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,30.346889,-3.021961)"
          id="text15"
@@ -11498,7 +11498,7 @@
          inkscape:label="B_6"><tspan
            x="223.69688"
            y="172.59675"
-           id="tspan6">Capped end</tspan></text><path
+           id="tspan21">Capped end</tspan></text><path
          style="fill:none;fill-opacity:1;stroke:#999999;stroke-width:0.25;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#ArrowWideRounded);marker-end:url(#ArrowWide)"
          d="M 76.10143,21.366223 V 31.469009"
          id="path13"
@@ -11511,9 +11511,9 @@
          inkscape:label="B_4"><tspan
            x="149.90625"
            y="99.338933"
-           id="tspan7">Tension</tspan></text><text
+           id="tspan22">Tension</tspan></text><text
          xml:space="preserve"
-         transform="matrix(0.26458333,0,0,0.26458333,53.324232,-0.6529545)"
+         transform="matrix(0.26458333,0,0,0.26458333,52.944091,-1.123379)"
          id="text12"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.7643px;font-family:Arial;-inkscape-font-specification:Arial;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect12);display:inline;fill:#999999;fill-opacity:1;stroke:none;stroke-width:0.377953;stroke-dasharray:none;stroke-opacity:1"
          x="38.006989"
@@ -11521,15 +11521,15 @@
          inkscape:label="B_3"><tspan
            x="99.69831"
            y="136.46198"
-           id="tspan8">Endocytic bud</tspan></text><text
+           id="tspan23">Endocytic bud</tspan></text><text
          xml:space="preserve"
-         transform="matrix(0.26458333,0,0,0.26458333,36.753004,14.3)"
+         transform="matrix(0.26458333,0,0,0.26458333,37.064286,-5.7445394)"
          id="text11"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.7643px;font-family:Arial;-inkscape-font-specification:Arial;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect11);display:inline;fill:#775a9d;fill-opacity:1;stroke:none;stroke-width:0.377953;stroke-dasharray:none;stroke-opacity:1"
          inkscape:label="B_2"><tspan
            x="113.5"
            y="155.09675"
-           id="tspan9">Linker</tspan></text><text
+           id="tspan24">Linker</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,30.557073,3.630219)"
          id="text10"
@@ -11537,7 +11537,7 @@
          inkscape:label="B_1"><tspan
            x="133"
            y="56.596746"
-           id="tspan10">Activated Arp2/3 complex</tspan></text></g><g
+           id="tspan25">Activated Arp2/3 complex</tspan></text></g><g
        id="g52"
        inkscape:label="Figure 1A"
        transform="translate(0.88439138,3.4415463)"><g
@@ -11561,7 +11561,7 @@
          inkscape:label="A_9"><tspan
            x="58.14407"
            y="44.029953"
-           id="tspan11">Conceptual model</tspan></text><g
+           id="tspan26">Conceptual model</tspan></text><g
          id="g51"
          inkscape:label="A_8"
          transform="translate(-0.00826823)"><path
@@ -11583,7 +11583,7 @@
          inkscape:label="A_7"><tspan
            x="42.568301"
            y="53.461593"
-           id="tspan12">Tension</tspan></text><text
+           id="tspan27">Tension</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,-3.65,-18.7)"
          id="text13"
@@ -11593,7 +11593,7 @@
          inkscape:label="A_6"><tspan
            x="38.878826"
            y="125.07487"
-           id="tspan13">Membrane</tspan></text><text
+           id="tspan28">Membrane</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,3.466466,2.5606669)"
          id="text9"
@@ -11603,7 +11603,7 @@
          inkscape:label="A_5"><tspan
            x="122.69459"
            y="57.082687"
-           id="tspan14">N-WASP</tspan></text><text
+           id="tspan29">N-WASP</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,0.80864091,-1.5060027)"
          id="text6"
@@ -11611,11 +11611,11 @@
          inkscape:label="A_4"><tspan
            x="132.14258"
            y="126.10417"
-           id="tspan15">Arp2/3 
+           id="tspan30">Arp2/3 
 </tspan><tspan
            x="132.14258"
            y="139.43755"
-           id="tspan39">complex</tspan></text><text
+           id="tspan31">complex</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,-0.4516188,-0.79033291)"
          id="text5"
@@ -11623,7 +11623,7 @@
          inkscape:label="A_3"><tspan
            x="121.47461"
            y="159.38933"
-           id="tspan40">Hip1R</tspan></text><text
+           id="tspan32">Hip1R</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,6.4732029,-16.446451)"
          id="text4"
@@ -11631,7 +11631,7 @@
          inkscape:label="A_2"><tspan
            x="125.45703"
            y="163.22917"
-           id="tspan41">Actin</tspan></text><text
+           id="tspan33">Actin</tspan></text><text
          xml:space="preserve"
          transform="matrix(0.26458333,0,0,0.26458333,4.9535946,1.6096279)"
          id="text1"
@@ -11639,7 +11639,7 @@
          inkscape:label="A_1"><tspan
            x="49.285156"
            y="163.49675"
-           id="tspan42">Clathrin</tspan></text></g></g><g
+           id="tspan34">Clathrin</tspan></text></g></g><g
      inkscape:groupmode="layer"
      id="layer2"
      inkscape:label="Labels"><text
@@ -11650,7 +11650,7 @@
        inkscape:label="G"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan43">G
+         id="tspan35">G
 </tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-45.530032,13.084829)"
@@ -11659,7 +11659,7 @@
        inkscape:label="F"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan44">F
+         id="tspan36">F
 </tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,39.566051,-57.232493)"
@@ -11668,7 +11668,7 @@
        inkscape:label="E"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan45">E</tspan></text><path
+         id="tspan37">E</tspan></text><path
        style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.266443;stroke-dasharray:none;stroke-opacity:1"
        d="m 79.070127,99.306662 h 2.604705"
        id="path21"
@@ -11684,7 +11684,7 @@
        inkscape:label="D_3"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan46">15 s</tspan></text><text
+         id="tspan38">15 s</tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-7.5520276,-58.169513)"
        id="text8-4-7-3"
@@ -11692,7 +11692,7 @@
        inkscape:label="D_2"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan47">10 s</tspan></text><g
+         id="tspan39">10 s</tspan></text><g
        id="g4586-0"
        inkscape:label="D_13"
        transform="translate(0.10926591,29.689907)"
@@ -11704,7 +11704,7 @@
          inkscape:label="D_124"><tspan
            x="8.8105469"
            y="456.48761"
-           id="tspan48">y</tspan></text><text
+           id="tspan40">y</tspan></text><text
          xml:space="preserve"
          transform="matrix(-0.48770532,0,0,-0.48770532,10.97082,317.07785)"
          id="text4573-6-6"
@@ -11712,7 +11712,7 @@
          inkscape:label="D_123"><tspan
            x="8.8105469"
            y="454.28981"
-           id="tspan49">x</tspan></text><path
+           id="tspan41">x</tspan></text><path
          style="fill:none;stroke:#ffffff;stroke-width:0.0821393;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ArrowWideRounded-1-9-4)"
          d="m 3.9115861,95.965068 v -1.93856"
          id="path4572-4-9-5"
@@ -11733,7 +11733,7 @@
          inkscape:label="D_124"><tspan
            x="8.8105469"
            y="456.48761"
-           id="tspan50">y</tspan></text><text
+           id="tspan42">y</tspan></text><text
          xml:space="preserve"
          transform="matrix(-0.48770532,0,0,-0.48770532,10.97082,317.07785)"
          id="text4573-6"
@@ -11741,7 +11741,7 @@
          inkscape:label="D_123"><tspan
            x="8.8105469"
            y="454.28981"
-           id="tspan51">x</tspan></text><path
+           id="tspan43">x</tspan></text><path
          style="fill:none;stroke:#ffffff;stroke-width:0.0821393;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ArrowWideRounded-1-9)"
          d="m 3.9115861,95.965068 v -1.93856"
          id="path4572-4-9"
@@ -11763,7 +11763,7 @@
          inkscape:label="C_114"><tspan
            x="8.8105469"
            y="456.48761"
-           id="tspan52">z</tspan></text><text
+           id="tspan44">z</tspan></text><text
          xml:space="preserve"
          transform="matrix(-0.48770532,0,0,-0.48770532,120.83101,269.50075)"
          id="text4573-6-7-7-4"
@@ -11771,7 +11771,7 @@
          inkscape:label="C_113"><tspan
            x="8.8105469"
            y="454.28981"
-           id="tspan53">x</tspan></text><path
+           id="tspan45">x</tspan></text><path
          style="fill:none;stroke:#ffffff;stroke-width:0.0821393;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ArrowWideRounded-1-9-1-1-1)"
          d="m 113.80512,48.266118 0.01,1.938536"
          id="path4572-4-9-9-9-6"
@@ -11789,7 +11789,7 @@
        inkscape:label="D_1"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan54">4 s</tspan></text><text
+         id="tspan46">4 s</tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-45.685062,-57.232493)"
        id="text8-4"
@@ -11797,7 +11797,7 @@
        inkscape:label="D"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan55">D
+         id="tspan47">D
 </tspan></text><path
        style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.393957;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
        d="m 163.64649,50.913251 h 5.69442"
@@ -11813,7 +11813,7 @@
          inkscape:label="C_114"><tspan
            x="8.8105469"
            y="456.48761"
-           id="tspan56">z</tspan></text><text
+           id="tspan48">z</tspan></text><text
          xml:space="preserve"
          transform="matrix(-0.48770532,0,0,-0.48770532,120.83101,269.50075)"
          id="text4573-6-7-7"
@@ -11821,7 +11821,7 @@
          inkscape:label="C_113"><tspan
            x="8.8105469"
            y="454.28981"
-           id="tspan57">x</tspan></text><path
+           id="tspan49">x</tspan></text><path
          style="fill:none;stroke:#ffffff;stroke-width:0.0821393;stroke-linecap:butt;stroke-linejoin:round;marker-end:url(#ArrowWideRounded-1-9-1-1)"
          d="m 113.80512,48.266118 0.01,1.938536"
          id="path4572-4-9-9-9"
@@ -11839,7 +11839,7 @@
        inkscape:label="C"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan58">C</tspan></text><text
+         id="tspan50">C</tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,3.2174401,-114.91033)"
        id="text8-4-0"
@@ -11847,7 +11847,7 @@
        inkscape:label="B"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan59">B</tspan></text><text
+         id="tspan51">B</tspan></text><text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-45.577574,-114.91033)"
        id="text8-4-0-7"
@@ -11855,4 +11855,4 @@
        inkscape:label="A"><tspan
          x="179.48828"
          y="465.3112"
-         id="tspan60">A</tspan></text></g></svg>
+         id="tspan52">A</tspan></text></g></svg>
